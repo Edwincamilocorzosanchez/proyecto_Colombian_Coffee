@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "proyecto_Colombian_Coffee", "proyecto_Colombian_Coffee.csproj", "{AF949009-BBD9-8F2C-DFD4-6838CDE8E000}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF949009-BBD9-8F2C-DFD4-6838CDE8E000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF949009-BBD9-8F2C-DFD4-6838CDE8E000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF949009-BBD9-8F2C-DFD4-6838CDE8E000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF949009-BBD9-8F2C-DFD4-6838CDE8E000}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E11641BF-2795-4EF6-948D-9C98FA0F8408}
+	EndGlobalSection
+EndGlobal
